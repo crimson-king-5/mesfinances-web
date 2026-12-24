@@ -1,0 +1,17 @@
+:root { --fond: #F3F4F6; --carte: #FFFFFF; --texte: #0F172A; --discret: #556070; --accent: #0F766E; --sur-accent: #FFFFFF; --ligne: #D5D9DF; }
+@media (prefers-color-scheme: dark) {
+  :root { --fond: #0B1114; --carte: #151C21; --texte: #E8EDF0; --discret: #9AA6B2; --accent: #2DD4BF; --sur-accent: #04201D; --ligne: #26313A; }
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; padding: 24px 16px; background: var(--fond); color: var(--texte); font: 16px/1.6 system-ui, sans-serif; }
+main { max-width: 640px; margin: 0 auto; padding: 24px; background: var(--carte); border-radius: 20px; }
+h1 { margin: 0 0 12px; font-size: 26px; line-height: 1.25; }
+h2 { margin: 24px 0 4px; font-size: 17px; }
+p { margin: 0 0 12px; overflow-wrap: anywhere; }
+.date, footer { color: var(--discret); font-size: 14px; }
+a { color: var(--accent); }
+label { display: block; font-weight: 600; margin-bottom: 6px; }
+textarea { width: 100%; padding: 12px; border: 1px solid var(--ligne); border-radius: 12px; background: var(--fond); color: var(--texte); font: 14px/1.5 monospace; }
+button { margin: 12px 0; min-height: 48px; padding: 0 20px; border: 0; border-radius: 14px; background: var(--accent); color: var(--sur-accent); font: 700 16px system-ui, sans-serif; cursor: pointer; }
+footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid var(--ligne); }
